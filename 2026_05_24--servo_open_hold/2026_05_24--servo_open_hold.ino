@@ -6,15 +6,15 @@
 //
 // Right-hand open angles (from Reivax ESP32 source: kinetix/firmware/esp32/include/Hand.h:50–66
 // applied in calibration mode at Hand.cpp:23–29):
-//   Thumb   = 0
-//   Index   = 0
-//   Middle  = 180   (inverted — opposite endpoint)
-//   Ring    = 0
-//   Little  = 180   (inverted — opposite endpoint)
+//   Thumb  (1) = 0
+//   Index  (2) = 0
+//   Middle (3) = 180   (inverted — opposite endpoint)
+//   Ring   (4) = 0
+//   Little (5) = 180   (inverted — opposite endpoint)
 
 #include <Servo.h>
 
-const int OPEN_ANGLE = 20;   // edit per servo before upload
+const int OPEN_ANGLE = 0;   // edit per servo before upload
 const int SIGNAL_PIN = 9;   // Arduino digital pin driving the servo's signal wire
 
 Servo s;
